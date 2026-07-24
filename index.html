@@ -1,70 +1,164 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Elegance | Tienda de ropa elegante</title>
-    <meta name="description" content="Elegance es una tienda de ropa femenina que ofrece prendas sofisticadas, cómodas y con estilo contemporáneo.">
-    <meta name="keywords" content="moda femenina, ropa elegante, tienda de ropa, vestidos, accesorios">
-    <link rel="icon" href="assets/logo-elegance.svg" type="image/svg+xml">
-  </head>
-  <body>
-    <header>
-      <a href="index.html">
-        <img src="assets/logo-elegance.svg" alt="Logotipo de la tienda Elegance" width="80" height="80">
-      </a>
-      <h1>Elegance</h1>
-      <nav aria-label="Navegación principal">
-        <ul>
-          <li><a href="index.html" aria-current="page">Inicio</a></li>
-          <li><a href="catalogo.html">Catálogo</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería de Arte Elegance</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-wrap">
+      <img src="assets/logo-elegance.svg" alt="Logo de Galería Elegance" class="logo" />
+      <span>Galería Elegance</span>
+    </div>
 
-    <main>
-      <section>
-        <h2>Ropa que acompaña tu día</h2>
-        <p>En Elegance creemos que ir bien vestida no tiene por qué ser complicado. Mezclamos piezas atemporales con un toque actual para que te sientas cómoda y con estilo, desde la mañana hasta la noche.</p>
-        <img src="assets/banner-elegance.svg" alt="Banner promocional de la colección de otoño e invierno de Elegance" width="600" height="250">
-      </section>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
 
-      <section>
-        <h2>Lo que más se lleva esta semana</h2>
-        <article>
-          <h3>Vestidos que funcionan para todo</h3>
-          <p>Desde looks de diario hasta opciones más especiales para una cena o una reunión, hay siempre algo que encaja.</p>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-overlay">
+        <p class="eyebrow">Exposición del mes</p>
+        <h1>Arte contemporáneo para espacios inspiradores</h1>
+        <a href="#galeria" class="btn-primary">Explorar colección</a>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="galeria">
+      <div class="section-heading">
+        <p class="eyebrow">Colección destacada</p>
+        <h2>Obras de nuestra galería</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=700&q=80" alt="Obra abstracta en tonos cálidos" />
+          <div class="card-overlay">
+            <h3>Voces del humo</h3>
+            <p>Abstracto · 2026</p>
+          </div>
         </article>
-        <article>
-          <h3>Blusas con personalidad</h3>
-          <p>Tejidos suaves, cortes limpios y colores que acompañan sin esfuerzo.</p>
+
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=700&q=80" alt="Pintura urbana con color violeta" />
+          <div class="card-overlay">
+            <h3>Esquina eléctrica</h3>
+            <p>Minimal · 2025</p>
+          </div>
         </article>
-      </section>
 
-      <aside>
-        <h2>Pequeños detalles que cambian mucho</h2>
-        <ul>
-          <li>Rebajas sorpresa cada martes.</li>
-          <li>Envío rápido y devoluciones sencillas.</li>
-          <li>Asesoría personalizada al entrar en tienda.</li>
-        </ul>
-      </aside>
-    </main>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=700&q=80" alt="Escena de paisaje con luces contrastantes" />
+          <div class="card-overlay">
+            <h3>Atardecer texturado</h3>
+            <p>Paisaje · 2024</p>
+          </div>
+        </article>
 
-    <footer>
-      <p>© 2026 Elegance. Todos los derechos reservados.</p>
-      <address>
-        <p>Correo: hola@elegance.com</p>
-        <p>Teléfono: +34 900 123 456</p>
-      </address>
-      <nav aria-label="Enlaces sociales">
-        <ul>
-          <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-          <li><a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a></li>
-        </ul>
-      </nav>
-    </footer>
-  </body>
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Composición con formas orgánicas" />
+          <div class="card-overlay">
+            <h3>Flujo íntimo</h3>
+            <p>Formas · 2026</p>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1578301978018-3005759f48f7?auto=format&fit=crop&w=700&q=80" alt="Obra con pinceladas intensas" />
+          <div class="card-overlay">
+            <h3>Ritmo en rojo</h3>
+            <p>Color · 2025</p>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1520637836862-4d197d17c90a?auto=format&fit=crop&w=700&q=80" alt="Cuadro geométrico con líneas suaves" />
+          <div class="card-overlay">
+            <h3>Señal de luz</h3>
+            <p>Geométrico · 2026</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="info-section" id="nosotros">
+      <div class="section-heading">
+        <p class="eyebrow">Sobre la galería</p>
+        <h2>Nuestra misión cultural</h2>
+      </div>
+
+      <div class="info-content">
+        <img src="assets/banner-elegance.svg" alt="Ilustración de la galería" class="info-image" />
+        <div class="info-text">
+          <p>
+            Elegance Gallery reúne artistas emergentes y obras contemporáneas que conectan emoción, textura y espacio.
+            Nuestra misión es crear una experiencia visual cercana, accesible y memorable para coleccionistas, estudiantes
+            y amantes del arte.
+          </p>
+          <p>
+            A través de exposiciones temporales, talleres y recorridos curatoriales, promovemos el diálogo entre la disciplina
+            artística y la vida cotidiana.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="section-heading">
+        <p class="eyebrow">Contacta con nosotros</p>
+        <h2>Solicita información</h2>
+      </div>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" name="name" placeholder="Tu nombre" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Asunto</label>
+          <input type="text" id="subject" name="subject" placeholder="¿Qué te interesa?" />
+        </div>
+
+        <div class="form-group form-group-full">
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="5" placeholder="Cuéntanos cómo podemos ayudarte"></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>© 2026 Elegance Gallery</p>
+    </div>
+
+    <div>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">Pinterest</a>
+    </div>
+
+    <div>
+      <a href="#inicio">Inicio</a>
+      <a href="#galeria">Colección</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </footer>
+</body>
 </html>
