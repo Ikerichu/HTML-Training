@@ -1,164 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Galería de Arte Elegance</title>
-  <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación de Lista de Contactos</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="logo-wrap">
-      <img src="assets/logo-elegance.svg" alt="Logo de Galería Elegance" class="logo" />
-      <span>Galería Elegance</span>
+    <div id="app">
+        <h1>Lista de Contactos</h1>
+        <div id="formContainer">
+            <input type="text" id="nameInput" placeholder="Introduce el nombre del contacto">
+            <input type="text" id="phoneInput" placeholder="Introduce el teléfono del contacto">
+            <button id="addContactButton">Agregar Contacto</button>
+        </div>
+        <ul id="contactList"></ul>
     </div>
 
-    <nav class="nav-menu">
-      <ul class="nav-links">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#galeria">Galería</a></li>
-        <li><a href="#nosotros">Nosotros</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="inicio">
-      <div class="hero-overlay">
-        <p class="eyebrow">Exposición del mes</p>
-        <h1>Arte contemporáneo para espacios inspiradores</h1>
-        <a href="#galeria" class="btn-primary">Explorar colección</a>
-      </div>
-    </section>
-
-    <section class="gallery-section" id="galeria">
-      <div class="section-heading">
-        <p class="eyebrow">Colección destacada</p>
-        <h2>Obras de nuestra galería</h2>
-      </div>
-
-      <div class="gallery-grid">
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=700&q=80" alt="Obra abstracta en tonos cálidos" />
-          <div class="card-overlay">
-            <h3>Voces del humo</h3>
-            <p>Abstracto · 2026</p>
-          </div>
-        </article>
-
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=700&q=80" alt="Pintura urbana con color violeta" />
-          <div class="card-overlay">
-            <h3>Esquina eléctrica</h3>
-            <p>Minimal · 2025</p>
-          </div>
-        </article>
-
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1547891654-e66ed7ebb968?auto=format&fit=crop&w=700&q=80" alt="Escena de paisaje con luces contrastantes" />
-          <div class="card-overlay">
-            <h3>Atardecer texturado</h3>
-            <p>Paisaje · 2024</p>
-          </div>
-        </article>
-
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Composición con formas orgánicas" />
-          <div class="card-overlay">
-            <h3>Flujo íntimo</h3>
-            <p>Formas · 2026</p>
-          </div>
-        </article>
-
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1578301978018-3005759f48f7?auto=format&fit=crop&w=700&q=80" alt="Obra con pinceladas intensas" />
-          <div class="card-overlay">
-            <h3>Ritmo en rojo</h3>
-            <p>Color · 2025</p>
-          </div>
-        </article>
-
-        <article class="gallery-card">
-          <img src="https://images.unsplash.com/photo-1520637836862-4d197d17c90a?auto=format&fit=crop&w=700&q=80" alt="Cuadro geométrico con líneas suaves" />
-          <div class="card-overlay">
-            <h3>Señal de luz</h3>
-            <p>Geométrico · 2026</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="info-section" id="nosotros">
-      <div class="section-heading">
-        <p class="eyebrow">Sobre la galería</p>
-        <h2>Nuestra misión cultural</h2>
-      </div>
-
-      <div class="info-content">
-        <img src="assets/banner-elegance.svg" alt="Ilustración de la galería" class="info-image" />
-        <div class="info-text">
-          <p>
-            Elegance Gallery reúne artistas emergentes y obras contemporáneas que conectan emoción, textura y espacio.
-            Nuestra misión es crear una experiencia visual cercana, accesible y memorable para coleccionistas, estudiantes
-            y amantes del arte.
-          </p>
-          <p>
-            A través de exposiciones temporales, talleres y recorridos curatoriales, promovemos el diálogo entre la disciplina
-            artística y la vida cotidiana.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contacto">
-      <div class="section-heading">
-        <p class="eyebrow">Contacta con nosotros</p>
-        <h2>Solicita información</h2>
-      </div>
-
-      <form class="contact-form">
-        <div class="form-group">
-          <label for="name">Nombre</label>
-          <input type="text" id="name" name="name" placeholder="Tu nombre" />
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" />
-        </div>
-
-        <div class="form-group">
-          <label for="subject">Asunto</label>
-          <input type="text" id="subject" name="subject" placeholder="¿Qué te interesa?" />
-        </div>
-
-        <div class="form-group form-group-full">
-          <label for="message">Mensaje</label>
-          <textarea id="message" name="message" rows="5" placeholder="Cuéntanos cómo podemos ayudarte"></textarea>
-        </div>
-
-        <button type="submit" class="btn-submit">Enviar</button>
-      </form>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div>
-      <p>© 2026 Elegance Gallery</p>
-    </div>
-
-    <div>
-      <a href="#">Instagram</a>
-      <a href="#">Facebook</a>
-      <a href="#">Pinterest</a>
-    </div>
-
-    <div>
-      <a href="#inicio">Inicio</a>
-      <a href="#galeria">Colección</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-  </footer>
+    <script src="script.js"></script>
 </body>
 </html>
+
