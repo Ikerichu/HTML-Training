@@ -15,7 +15,6 @@ function renderContacts() {
         contactInfo.textContent = `${contact.name} - ${contact.phone}`;
 
         listItem.appendChild(contactInfo);
-        listItem.appendChild(deleteButton);
         contactList.appendChild(listItem);
     });
 }
