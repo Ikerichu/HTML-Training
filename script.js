@@ -11,10 +11,19 @@ function renderContacts() {
     contacts.forEach((contact, index) => {
         const listItem = document.createElement('li');
         const contactInfo = document.createElement('span');
+        const deleteButton = document.createElement('button');
 
         contactInfo.textContent = `${contact.name} - ${contact.phone}`;
+        deleteButton.textContent = 'Eliminar';
+        deleteButton.type = 'button';
+
+        deleteButton.addEventListener('click', () => {
+            contacts.splice(index, 1);
+            renderContacts();
+        });
 
         listItem.appendChild(contactInfo);
+        listItem.appendChild(deleteButton);
         contactList.appendChild(listItem);
     });
 }
